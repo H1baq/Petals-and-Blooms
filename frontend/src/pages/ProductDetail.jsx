@@ -31,7 +31,7 @@ const ProductDetail = () => {
         <div className="flex flex-col justify-center">
           <span className="text-xs uppercase tracking-widest text-gray-400 mb-2">{flower.category_name}</span>
           <h1 className="text-4xl font-serif text-gray-900 mb-4">{flower.name}</h1>
-          <p className="text-2xl text-gray-800 mb-6">${flower.price}</p>
+          <p className="text-2xl text-gray-800 mb-6">Ksh {flower.price.toLocaleString()}</p>
           <p className="text-gray-600 leading-relaxed mb-10">{flower.description}</p>
           
           <button className="w-full bg-gray-900 text-white py-4 flex items-center justify-center space-x-2 hover:bg-black transition">

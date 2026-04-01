@@ -22,7 +22,7 @@ const Home = ({ flowers, loading }) => (
               <img src={flower.image} className="object-cover w-full h-full group-hover:scale-105 transition-all duration-700" />
             </div>
             <h3 className="text-lg font-medium text-gray-800">{flower.name}</h3>
-            <p className="text-gray-500">${flower.price}</p>
+            <p className="text-gray-500">Ksh {flower.price.toLocaleString()}</p>
           </Link>
         ))}
       </div>
